@@ -1,0 +1,19 @@
+{
+  "name": "quangfun-complete-v71",
+  "version": "92.0.0",
+  "description": "QuangFun mobile app with Android old compatibility fix",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "otplib": "^12.0.1",
+    "pg": "^8.13.1",
+    "imapflow": "^1.0.184",
+    "mailparser": "^3.7.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
